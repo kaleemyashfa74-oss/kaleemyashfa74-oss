@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Yashi Kaleem
+# 👋 Hi, I'm Yashfa Kaleem
 
 ### 💻 BS Information Technology Student | Aspiring Software Developer
 
